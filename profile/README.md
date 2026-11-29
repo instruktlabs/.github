@@ -9,6 +9,7 @@ An independent lab for real-time graphics, simulation and games, and for the too
 - **[Kiln](https://kilnstudio.tools)**: build and revise 3D assets with your coding agent. Local MCP server, CLI and SDK; editable source plus GLB export. MIT · [source](https://github.com/instruktlabs/kiln) · [docs](https://kilnstudio.tools/docs/install/) · [npm](https://www.npmjs.com/package/@instruktlabs/kiln)
 - **[Holodeck](https://holodeck.kilnstudio.tools)**: a local browser workspace where you and your coding agent build 3D worlds, then walk them. Early prototype, powered by Kiln. MIT code, CC0 bundled assets · [source](https://github.com/instruktlabs/holodeck)
 - **[Hosted Kiln](https://kiln.instruktlabs.com)**: Kiln as a remote MCP server. Free, invite-only and deliberately small; ask for access in the Kiln Discord.
+- **[construkt](https://github.com/instruktlabs/construkt)**: tells your coding agent where it is running. One MCP tool call returns the machine, how busy it is, the other machines and storage it can reach, who it works for and the local time, in the same shape in every harness. MIT · [source](https://github.com/instruktlabs/construkt) · [npm](https://www.npmjs.com/package/@instruktlabs/construkt)
 
 ### Games
 
